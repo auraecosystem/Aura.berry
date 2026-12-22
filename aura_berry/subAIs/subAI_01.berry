@@ -1,0 +1,14 @@
+name: SubAI-1
+level: 24
+category: matrix
+capabilities:
+  - parallel task execution
+  - assist main AI in complex scenarios
+dependencies:
+  - M1
+evolution_criteria:
+  performanceScore: 0
+  tasksCompleted: 0
+memory:
+  shortTerm: 5
+  longTerm: 25

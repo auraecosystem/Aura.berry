@@ -1,0 +1,14 @@
+name: SubAI-2
+level: 25
+category: matrix
+capabilities:
+  - independent task specialization
+  - return verified results to coordinator
+dependencies:
+  - M2
+evolution_criteria:
+  performanceScore: 0
+  tasksCompleted: 0
+memory:
+  shortTerm: 5
+  longTerm: 30

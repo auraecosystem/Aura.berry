@@ -1,0 +1,13 @@
+name: QL1
+level: 21
+category: quantum
+capabilities:
+  - "parallel reasoning"
+  - "predictive simulations"
+dependencies: ["XLSL","NeoMind"]
+evolution_criteria:
+  performanceScore: 1200
+  tasksCompleted: 250
+memory:
+  shortTerm: 15
+  longTerm: 75

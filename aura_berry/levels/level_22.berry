@@ -1,0 +1,13 @@
+name: QL2
+level: 22
+category: quantum
+capabilities:
+  - "quantum state exploration"
+  - "noise-aware simulation"
+dependencies: ["QL1","XLSL"]
+evolution_criteria:
+  performanceScore: 1500
+  tasksCompleted: 300
+memory:
+  shortTerm: 16
+  longTerm: 80

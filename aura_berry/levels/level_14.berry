@@ -1,0 +1,13 @@
+name: HLM14
+level: 14
+category: human
+capabilities:
+  - "multi-step problem solving"
+  - "result verification"
+dependencies: ["level_13"]
+evolution_criteria:
+  performanceScore: 640
+  tasksCompleted: 130
+memory:
+  shortTerm: 13
+  longTerm: 84

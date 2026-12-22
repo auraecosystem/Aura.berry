@@ -1,0 +1,13 @@
+name: HLM15
+level: 15
+category: human
+capabilities:
+  - "scenario analysis"
+  - "workflow composition"
+dependencies: ["level_14"]
+evolution_criteria:
+  performanceScore: 700
+  tasksCompleted: 140
+memory:
+  shortTerm: 13
+  longTerm: 86

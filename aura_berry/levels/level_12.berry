@@ -1,0 +1,13 @@
+name: HLM12
+level: 12
+category: human
+capabilities:
+  - "workflow planning"
+  - "cross-sheet reasoning"
+dependencies: ["level_11"]
+evolution_criteria:
+  performanceScore: 520
+  tasksCompleted: 120
+memory:
+  shortTerm: 12
+  longTerm: 78

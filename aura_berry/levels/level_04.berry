@@ -1,0 +1,13 @@
+name: HLM4
+level: 4
+category: human
+capabilities:
+  - "conversation continuity"
+  - "basic task sequencing"
+dependencies: ["level_03"]
+evolution_criteria:
+  performanceScore: 80
+  tasksCompleted: 20
+memory:
+  shortTerm: 10
+  longTerm: 57

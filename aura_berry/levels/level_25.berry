@@ -1,0 +1,13 @@
+name: M2
+level: 25
+category: matrix
+capabilities:
+  - "cross-matrix coordination"
+  - "parallel sub-AI supervision"
+dependencies: ["M1"]
+evolution_criteria:
+  performanceScore: 2600
+  tasksCompleted: 450
+memory:
+  shortTerm: 22
+  longTerm: 110

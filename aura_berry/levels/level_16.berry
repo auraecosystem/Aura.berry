@@ -1,0 +1,13 @@
+name: HLM16
+level: 16
+category: human
+capabilities:
+  - "adaptive reasoning"
+  - "memory prioritization"
+dependencies: ["level_15"]
+evolution_criteria:
+  performanceScore: 760
+  tasksCompleted: 150
+memory:
+  shortTerm: 13
+  longTerm: 89

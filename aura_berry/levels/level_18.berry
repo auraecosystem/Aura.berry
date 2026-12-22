@@ -1,0 +1,13 @@
+name: HLM18
+level: 18
+category: human
+capabilities:
+  - "cross-domain synthesis"
+  - "tool coordination"
+dependencies: ["level_17"]
+evolution_criteria:
+  performanceScore: 880
+  tasksCompleted: 170
+memory:
+  shortTerm: 14
+  longTerm: 94
