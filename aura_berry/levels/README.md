@@ -31,9 +31,9 @@
 
 ⸻
 
-Human Levels Example
+# Human Levels Example
 
-level_01.berry
+```level_01.berry
 
 name: KLM
 level: 1
@@ -48,8 +48,8 @@ evolution_criteria:
 memory:
   shortTerm: 10
   longTerm: 50
-
-level_05.berry
+```
+```level_05.berry
 
 name: HLM5
 level: 5
@@ -65,8 +65,8 @@ evolution_criteria:
 memory:
   shortTerm: 12
   longTerm: 60
-
-level_20.berry
+```
+```level_20.berry
 
 name: OMEGA
 level: 20
@@ -85,14 +85,11 @@ evolution_criteria:
 memory:
   shortTerm: 15
   longTerm: 100
-
+```
 
 ⸻
 
-Quantum Levels Example
-
-level_21.berry
-
+[Quantum Levels Example](level_21.berry)
 name: QL1
 level: 21
 category: quantum
@@ -109,7 +106,7 @@ memory:
   shortTerm: 15
   longTerm: 75
 
-level_23.berry
+[Quantum Levels](level_23.berry)
 
 name: QL3
 level: 23
@@ -127,12 +124,9 @@ memory:
   shortTerm: 18
   longTerm: 85
 
-
 ⸻
 
-Matrix Levels Example
-
-level_24.berry
+[Matrix Levels Example](level_24.berry)
 
 name: M1
 level: 24
@@ -149,7 +143,7 @@ memory:
   shortTerm: 20
   longTerm: 100
 
-level_26.berry
+[matrux](level_26.berry)
 
 name: M3
 level: 26
@@ -169,7 +163,7 @@ memory:
 
 ⸻
 
-Example Module (XLSL.module)
+[Example Module ](XLSL.module)
 
 name: XLSL
 version: 1.0
@@ -185,7 +179,7 @@ Other modules:
 
 ⸻
 
-Example Task Template (task_01.json)
+[Example Task Template ](task_01.json)
 
 {
   "taskName": "Analyze Spreadsheet",
@@ -202,7 +196,7 @@ Example Task Template (task_01.json)
 
 ⸻
 
-Example Sub-AI (subAI_01.berry)
+[Example Sub-AI ](subAI_01.berry)
 
 name: SubAI-1
 level: 24
@@ -256,11 +250,11 @@ Folder Structure
 
 ⸻
 
-Human Levels (level_01.berry → level_20.berry)
+[Human Levels ](level_01.berry→level_20.berry)
 
 I’ll show all key levels with a pattern so you can extend to 20 human levels:
 
-level_01.berry
+```level_01.berry
 
 name: KLM
 level: 1
@@ -275,8 +269,8 @@ evolution_criteria:
 memory:
   shortTerm: 10
   longTerm: 50
-
-level_05.berry
+```
+```level_05.berry
 
 name: HLM5
 level: 5
@@ -292,8 +286,8 @@ evolution_criteria:
 memory:
   shortTerm: 12
   longTerm: 60
-
-level_10.berry
+```
+```level_10.berry
 
 name: HLM10
 level: 10
@@ -309,8 +303,8 @@ evolution_criteria:
 memory:
   shortTerm: 14
   longTerm: 70
-
-level_20.berry
+```
+```level_20.berry
 
 name: OMEGA
 level: 20
@@ -330,12 +324,12 @@ memory:
   shortTerm: 15
   longTerm: 100
 
-
+```
 ⸻
 
-Quantum Levels (level_21.berry → level_23.berry)
+[Quantum Levels ](level_21.berry→level_23.berry)
 
-level_21.berry
+```level_21.berry
 
 name: QL1
 level: 21
@@ -352,8 +346,8 @@ evolution_criteria:
 memory:
   shortTerm: 15
   longTerm: 75
-
-level_23.berry
+```
+```level_23.berry
 
 name: QL3
 level: 23
@@ -370,13 +364,13 @@ evolution_criteria:
 memory:
   shortTerm: 18
   longTerm: 85
-
+```
 
 ⸻
 
-Matrix Levels (level_24.berry → level_26.berry)
+[Matrix Levels ](level_24.berry→level_26.berry)
 
-level_24.berry
+```level_24.berry
 
 name: M1
 level: 24
@@ -392,8 +386,8 @@ evolution_criteria:
 memory:
   shortTerm: 20
   longTerm: 100
-
-level_26.berry
+```
+```level_26.berry
 
 name: M3
 level: 26
@@ -409,13 +403,13 @@ evolution_criteria:
 memory:
   shortTerm: 25
   longTerm: 120
-
+```
 
 ⸻
 
-Modules Example (modules/)
+[Modules Example ](modules/)
 
-XLSL.module
+```XLSL.module
 
 name: XLSL
 version: 1.0
@@ -424,8 +418,8 @@ capabilities:
   - spreadsheet parsing
   - generate tables
 dependencies: []
-
-NeoMind.module
+```
+```NeoMind.module
 
 name: NeoMind
 version: 1.0
@@ -433,8 +427,8 @@ capabilities:
   - advanced reasoning
   - embeddings support
 dependencies: []
-
-Embeddings.module
+```
+```Embeddings.module
 
 name: Embeddings
 version: 1.0
@@ -443,12 +437,12 @@ capabilities:
   - vector representation
 dependencies: []
 
-
+```
 ⸻
 
-Tasks Example (tasks/)
+[Tasks Example ](tasks/)
 
-task_01.json
+```task_01.json
 
 {
   "taskName": "Analyze Spreadsheet",
@@ -461,13 +455,13 @@ task_01.json
   },
   "description": "Parse the dataset and generate summary insights."
 }
-
+```
 
 ⸻
 
-Sub-AI Example (subAIs/)
+[Sub-AI Example ](subAIs/)
 
-subAI_01.berry
+```subAI_01.berry
 
 name: SubAI-1
 level: 24
@@ -483,11 +477,11 @@ evolution_criteria:
 memory:
   shortTerm: 5
   longTerm: 25
-
+```
 
 ⸻
 
-✅ Outcome
+> ✅ Outcome
 	•	All 26 levels defined (human → quantum → matrix)
 	•	Modules ready for loading
 	•	Tasks to increment performanceScore
