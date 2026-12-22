@@ -1,0 +1,13 @@
+name: HLM13
+level: 13
+category: human
+capabilities:
+  - "pattern recognition"
+  - "data quality checks"
+dependencies: ["level_12"]
+evolution_criteria:
+  performanceScore: 580
+  tasksCompleted: 130
+memory:
+  shortTerm: 13
+  longTerm: 81

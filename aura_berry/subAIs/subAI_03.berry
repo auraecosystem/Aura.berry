@@ -1,0 +1,14 @@
+name: SubAI-3
+level: 26
+category: matrix
+capabilities:
+  - multi-agent coordination
+  - parallel scenario evaluation
+dependencies:
+  - M3
+evolution_criteria:
+  performanceScore: 0
+  tasksCompleted: 0
+memory:
+  shortTerm: 5
+  longTerm: 35

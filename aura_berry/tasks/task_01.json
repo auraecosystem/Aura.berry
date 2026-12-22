@@ -1,0 +1,10 @@
+{
+  "taskName": "Analyze Spreadsheet",
+  "module": "XLSL",
+  "requiredLevel": 3,
+  "reward": {
+    "performanceScore": 20,
+    "tasksCompleted": 1
+  },
+  "description": "Parse a dataset and generate summary insights."
+}

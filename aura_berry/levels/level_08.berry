@@ -1,0 +1,13 @@
+name: HLM8
+level: 8
+category: human
+capabilities:
+  - "tool selection"
+  - "task planning"
+dependencies: ["level_07"]
+evolution_criteria:
+  performanceScore: 260
+  tasksCompleted: 60
+memory:
+  shortTerm: 11
+  longTerm: 68

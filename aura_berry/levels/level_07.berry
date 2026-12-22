@@ -1,0 +1,13 @@
+name: HLM7
+level: 7
+category: human
+capabilities:
+  - "knowledge retrieval"
+  - "question decomposition"
+dependencies: ["level_06"]
+evolution_criteria:
+  performanceScore: 200
+  tasksCompleted: 50
+memory:
+  shortTerm: 11
+  longTerm: 65

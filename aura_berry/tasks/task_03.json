@@ -1,0 +1,10 @@
+{
+  "taskName": "Build Semantic Index",
+  "module": "Embeddings",
+  "requiredLevel": 8,
+  "reward": {
+    "performanceScore": 50,
+    "tasksCompleted": 1
+  },
+  "description": "Create vector representations for approved workbook text and metadata."
+}

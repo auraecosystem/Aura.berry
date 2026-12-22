@@ -1,0 +1,13 @@
+name: HLM3
+level: 3
+category: human
+capabilities:
+  - "intent recognition"
+  - "follow direct instructions"
+dependencies: ["level_02"]
+evolution_criteria:
+  performanceScore: 60
+  tasksCompleted: 15
+memory:
+  shortTerm: 10
+  longTerm: 55

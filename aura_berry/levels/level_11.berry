@@ -1,0 +1,13 @@
+name: HLM11
+level: 11
+category: human
+capabilities:
+  - "comparative analysis"
+  - "error detection"
+dependencies: ["level_10"]
+evolution_criteria:
+  performanceScore: 460
+  tasksCompleted: 110
+memory:
+  shortTerm: 12
+  longTerm: 76

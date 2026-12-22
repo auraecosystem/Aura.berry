@@ -1,0 +1,13 @@
+name: HLM6
+level: 6
+category: human
+capabilities:
+  - "summarization"
+  - "structured responses"
+dependencies: ["level_05"]
+evolution_criteria:
+  performanceScore: 160
+  tasksCompleted: 40
+memory:
+  shortTerm: 11
+  longTerm: 63

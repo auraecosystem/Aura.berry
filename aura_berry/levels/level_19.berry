@@ -1,0 +1,13 @@
+name: HLM19
+level: 19
+category: human
+capabilities:
+  - "long-horizon planning"
+  - "self-evaluation"
+dependencies: ["level_18"]
+evolution_criteria:
+  performanceScore: 940
+  tasksCompleted: 180
+memory:
+  shortTerm: 14
+  longTerm: 97

@@ -1,0 +1,13 @@
+name: HLM10
+level: 10
+category: human
+capabilities:
+  - "predictive reasoning"
+  - "XLSL module access"
+dependencies: ["level_09"]
+evolution_criteria:
+  performanceScore: 400
+  tasksCompleted: 100
+memory:
+  shortTerm: 12
+  longTerm: 73

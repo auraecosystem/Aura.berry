@@ -1,1 +1,7 @@
-
+name: XLSL
+version: "1.0"
+capabilities:
+  - data analysis
+  - spreadsheet parsing
+  - generate tables
+dependencies: []

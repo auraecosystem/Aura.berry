@@ -1,0 +1,13 @@
+name: HLM2
+level: 2
+category: human
+capabilities:
+  - "context retention"
+  - "answer simple factual questions"
+dependencies: ["level_01"]
+evolution_criteria:
+  performanceScore: 40
+  tasksCompleted: 10
+memory:
+  shortTerm: 10
+  longTerm: 52

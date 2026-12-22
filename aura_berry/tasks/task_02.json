@@ -1,0 +1,10 @@
+{
+  "taskName": "Reason Across Sheets",
+  "module": "NeoMind",
+  "requiredLevel": 5,
+  "reward": {
+    "performanceScore": 35,
+    "tasksCompleted": 1
+  },
+  "description": "Compare related sheets, explain patterns, and identify uncertainty."
+}

@@ -1,0 +1,14 @@
+name: OMEGA
+level: 20
+category: human
+capabilities:
+  - "full human-level brain capacity"
+  - "multi-task handling"
+  - "predictive reasoning"
+dependencies: ["XLSL","NeoMind","Embeddings"]
+evolution_criteria:
+  performanceScore: 1000
+  tasksCompleted: 200
+memory:
+  shortTerm: 15
+  longTerm: 100

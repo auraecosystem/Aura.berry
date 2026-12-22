@@ -1,0 +1,7 @@
+name: NeoMind
+version: "1.0"
+capabilities:
+  - advanced reasoning
+  - embeddings support
+dependencies:
+  - Embeddings

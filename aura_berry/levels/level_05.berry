@@ -1,0 +1,13 @@
+name: HLM5
+level: 5
+category: human
+capabilities:
+  - "context awareness"
+  - "multi-step reasoning"
+dependencies: ["level_04"]
+evolution_criteria:
+  performanceScore: 120
+  tasksCompleted: 30
+memory:
+  shortTerm: 11
+  longTerm: 60
