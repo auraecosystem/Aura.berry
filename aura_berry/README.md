@@ -33,7 +33,7 @@
 
 # Human Levels Example
 
-```level_01.berry
+[level_01.berry]
 
 name: KLM
 level: 1
@@ -48,8 +48,8 @@ evolution_criteria:
 memory:
   shortTerm: 10
   longTerm: 50
-```
-```level_05.berry
+  
+[level_05.berry]
 
 name: HLM5
 level: 5
@@ -65,8 +65,8 @@ evolution_criteria:
 memory:
   shortTerm: 12
   longTerm: 60
-```
-```level_20.berry
+
+[level_20.berry]
 
 name: OMEGA
 level: 20
@@ -85,7 +85,6 @@ evolution_criteria:
 memory:
   shortTerm: 15
   longTerm: 100
-```
 
 ⸻
 
